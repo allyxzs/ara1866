@@ -1,0 +1,30 @@
+{
+  "threshold": 75,
+  "kind": "all",
+  "items": [
+    {
+      "name": "Atlanta (ATL)",
+      "place": "Atlanta, United States",
+      "kind": "americas",
+      "value": 104.7,
+      "aux": 2,
+      "year": 1925
+    },
+    {
+      "name": "Dubai (DXB)",
+      "place": "Dubai, UAE",
+      "kind": "asia",
+      "value": 87.0,
+      "aux": 3,
+      "year": 1960
+    },
+    {
+      "name": "Dallas/Fort Worth (DFW)",
+      "place": "Texas, United States",
+      "kind": "americas",
+      "value": 81.8,
+      "aux": 5,
+      "year": 1974
+    }
+  ]
+}
